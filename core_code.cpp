@@ -564,7 +564,7 @@ void displayGuests(){
 
 void stats(){
 
-    double crowdPercentage = (guestInside / MAX) * 100;
+    double crowdPercentage = (guestInside * 100.0) / MAX;
 
     cout << "==============================" << endl;
     cout << "Total Space: " << MAX << endl;
